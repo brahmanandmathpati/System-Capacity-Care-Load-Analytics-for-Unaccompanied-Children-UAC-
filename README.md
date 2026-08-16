@@ -124,7 +124,7 @@ drop-in change — implement a `_prophet_forecast(train, steps)` /
 - [ ] PDF export of the full dashboard (currently CSV export only)
 - [ ] Automated daily re-scrape of the HHS source data
 - [ ] Unit tests for `utils.py` feature calculations
-- [ ] Screenshot gallery in `images/` for this README
+- [ ] Screenshot gallery in `images/` for this README.
 
 ---
 
